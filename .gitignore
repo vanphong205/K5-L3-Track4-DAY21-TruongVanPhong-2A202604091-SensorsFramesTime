@@ -9,3 +9,4 @@ __pycache__/
 data/my_log/
 results/preflight.json
 results/score_public.json
+my-docs/
